@@ -1,0 +1,12 @@
+name: demo-tests
+on: [push, pull_request]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      # Les etapes openssl/sizes sont exclues : elles exigent OpenSSL 3.5+ (absent des runners par defaut).
+      - run: python run_all.py demo scenarios auth

@@ -1,0 +1,17 @@
+# Cles et certificats generes par les demos : NE JAMAIS PUBLIER
+server_sig.key
+server_sig.pub
+key.pem
+cert.pem
+*.pem
+*.key
+
+# Fichiers generes a l'execution
+tape.json
+shor_oracle.json
+report.txt
+
+# Python
+.venv/
+__pycache__/
+*.pyc
